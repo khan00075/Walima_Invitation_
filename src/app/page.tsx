@@ -99,10 +99,10 @@ export default function WeddingPage() {
       {/* Welcome Card & Grandmother's Invitation */}
       <WelcomeSection />
 
-      {/* Wedding Events: Nikah & Valima */}
+      {/* Wedding Event: Dawat-e-Walima */}
       <WeddingEvents />
 
-      {/* Live Countdown to Nikah */}
+      {/* Live Countdown to Walima */}
       <WeddingCountdown />
 
       {/* Interactive Scratch to Reveal Couple Card */}

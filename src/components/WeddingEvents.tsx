@@ -29,12 +29,8 @@ export function WeddingEvents() {
     [event.address, event.city, event.state, event.country].filter(Boolean).join(", ");
 
   const createGoogleCalendarLink = (event: (typeof weddingData.events)[0]) => {
-    // Nikah: 2027-01-30T19:00:00+05:30 -> UTC: 20270130T133000Z
-    // Valima: 2027-01-31T19:00:00+05:30 -> UTC: 20270131T133000Z
-    const dates =
-      event.id === "nikah"
-        ? "20270130T133000Z/20270130T173000Z"
-        : "20270131T133000Z/20270131T173000Z";
+    // Walima: 2027-01-31T19:00:00+05:30 -> UTC: 20270131T133000Z
+    const dates = "20270131T133000Z/20270131T173000Z";
 
     const addressLine = formatAddressParts(event);
     const title = encodeURIComponent(
@@ -64,15 +60,20 @@ export function WeddingEvents() {
             Auspicious Celebrations
           </h2>
           <p className="font-serif italic text-sm sm:text-base text-[#5E5A4F]">
-            We cordially invite you and your family to grace both auspicious occasions with your esteemed presence and heartfelt prayers.
+            We cordially invite you and your family to grace this auspicious occasion with your esteemed presence and heartfelt prayers.
           </p>
           <OrnamentalDivider variant="gold" symbol="floral" className="mt-4" />
         </div>
 
-        {/* Two Event Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+        {/* Event Cards Grid (centered when single event) */}
+        <div
+          className={
+            weddingData.events.length === 1
+              ? "max-w-xl mx-auto"
+              : "grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10"
+          }
+        >
           {weddingData.events.map((event, index) => {
-            const isNikah = event.id === "nikah";
             const addressParts = formatAddressParts(event);
             const fullAddress = addressParts ? `${event.venue}, ${addressParts}` : event.venue;
 
@@ -82,13 +83,7 @@ export function WeddingEvents() {
                 className="relative rounded-3xl bg-white border-2 border-[#B58B35]/40 shadow-xl overflow-hidden flex flex-col justify-between hover:shadow-2xl transition-all duration-300 group"
               >
                 {/* Top Islamic Arch Header Banner */}
-                <div
-                  className={`p-6 sm:p-8 text-center text-white relative ${
-                    isNikah
-                      ? "bg-gradient-to-br from-[#18281F] via-[#243A2D] to-[#16241B]"
-                      : "bg-gradient-to-br from-[#2E4B3A] via-[#243A2D] to-[#18281F]"
-                  }`}
-                >
+                <div className="p-6 sm:p-8 text-center text-white relative bg-gradient-to-br from-[#2E4B3A] via-[#243A2D] to-[#18281F]">
                   {/* Subtle corner flourish */}
                   <div className="absolute top-3 left-3 w-6 h-6 border-t border-l border-[#E5C365]/50 pointer-events-none" />
                   <div className="absolute top-3 right-3 w-6 h-6 border-t border-r border-[#E5C365]/50 pointer-events-none" />

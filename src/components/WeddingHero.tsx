@@ -24,9 +24,9 @@ export function WeddingHero({ onOpenVideo }: WeddingHeroProps) {
       <div className="relative z-10 max-w-3xl mx-auto flex flex-col items-center">
         {/* Monogram Crest */}
         <div className="mb-4 inline-flex items-center justify-center">
-          <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full border-2 border-[#B58B35] bg-[#F8F3E8] shadow-md flex items-center justify-center p-1.5 glow-gold">
-            <div className="w-full h-full rounded-full border border-[#B58B35]/40 flex flex-col items-center justify-center">
-              <span className="font-display text-[#B58B35] text-base sm:text-lg font-bold tracking-widest">
+          <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full border-2 border-[#B58B35] bg-[#F8F3E8] shadow-md flex items-center justify-center p-1.5 glow-gold">
+            <div className="w-full h-full rounded-full border border-[#B58B35]/40 flex items-center justify-center">
+              <span className="font-display text-[#B58B35] text-sm sm:text-base font-bold tracking-wider whitespace-nowrap leading-none">
                 {weddingData.monogram}
               </span>
             </div>

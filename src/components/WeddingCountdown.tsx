@@ -72,7 +72,7 @@ export function WeddingCountdown() {
       <div className="relative z-10 max-w-4xl mx-auto text-center">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#B58B35]/20 border border-[#B58B35]/40 text-[#E5C365] text-xs font-serif uppercase tracking-widest mb-4">
           <Clock className="w-3.5 h-3.5" />
-          <span>Countdown to the Nikah</span>
+          <span>Countdown to the Walima</span>
         </div>
 
         <h2 className="font-display text-2xl sm:text-4xl text-[#F8F3E8] font-bold tracking-tight mb-2">
@@ -80,7 +80,7 @@ export function WeddingCountdown() {
         </h2>
 
         <p className="font-serif italic text-sm sm:text-base text-[#9DA78B] max-w-lg mx-auto mb-6">
-          Mehfil-e-Nikah commences on Saturday, 30 January 2027 at 7:00 PM IST
+          Dawat-e-Walima commences on Sunday, 31 January 2027 at 7:00 PM IST
         </p>
 
         <OrnamentalDivider variant="gold" symbol="star" className="my-4" />

@@ -49,11 +49,11 @@ export const metadata: Metadata = {
   ),
   title: "Shoeb Khan & Ayesha — Wedding Invitation",
   description:
-    "A wedding invitation for the Mehfil-e-Nikah on 30 January 2027 and Dawat-e-Valima on 31 January 2027.",
+    "A wedding invitation for the Dawat-e-Walima on 31 January 2027.",
   openGraph: {
-    title: "Shoeb Khan & Ayesha — Wedding Invitation",
+    title: "Shoeb Khan & Aiyesha — Walima Invitation",
     description:
-      "A wedding invitation for the Mehfil-e-Nikah on 30 January 2027 and Dawat-e-Valima on 31 January 2027.",
+      "A wedding invitation for the Dawat-e-Walima on 31 January 2027.",
     images: [
       {
         url: "/images/wedding-artwork.png",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Shoeb Khan & Ayesha — Wedding Invitation",
     description:
-      "Mehfil-e-Nikah: 30 January 2027 | Dawat-e-Valima: 31 January 2027",
+      "Dawat-e-Walima: Sunday, 31 January 2027 at 7:00 PM",
     images: ["/images/wedding-artwork.png"],
   },
   icons: {

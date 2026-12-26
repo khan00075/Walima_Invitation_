@@ -53,7 +53,7 @@ export interface WeddingData {
   dateSummary: string;
   islamicDateSummary: string;
   locationSummary: string;
-  targetDateTimeISO: string; // Nikah target in IST: 2026-10-18T12:30:00+05:30
+  targetDateTimeISO: string; // Walima target in IST: 2027-01-31T19:00:00+05:30
   mainInvitationMessage: {
     heading: string;
     invitationBy: string;
@@ -90,55 +90,37 @@ export const weddingData: WeddingData = {
   bismillahEnglish:
     "In the name of Allah, the Most Beneficent, the Most Merciful",
   bride: {
-    fullName: "Ayesha Siddiqua",
+    fullName: "Aiyesha Siddiqua",
     qualifications: "",
-    shortName: "Ayesha Siddiqua",
+    shortName: "Aiyesha Siddiqua",
   },
   groom: {
-    fullName: "Shoeb",
+    fullName: "Shoeb Khan",
     qualifications: "",
-    shortName: "Shoeb",
+    shortName: "Shoeb Khan",
   },
   monogram: "S & A",
-  dateSummary: "30 January 2027",
-  islamicDateSummary: "22nd Sha'ban 1448 Hijri",
-  locationSummary: "THE GOLDEN MARRIAGE GROUND",
-  targetDateTimeISO: "2027-01-30T19:00:00+05:30",
+  dateSummary: "31 January 2027",
+  islamicDateSummary: "23rd Sha'ban 1448 Hijri",
+  locationSummary: "Jivdani Shaadi Ground",
+  targetDateTimeISO: "2027-01-31T19:00:00+05:30",
   mainInvitationMessage: {
-    heading: "Wedding Invitation",
+    heading: "Walima Invitation",
     invitationBy: "Mr. Shamsheer Khan & Family",
-    body: "cordially solicit your gracious presence and blessings on the auspicious occasion of the marriage of their beloved son, Shoeb with Ayesha Siddiqua.",
+    body: "cordially solicit your gracious presence and blessings on the auspicious occasion of the marriage of their beloved son, Shoeb Khan with Aiyesha Siddiqua.",
     eventInvite:
-      "With the blessings of Allah and our families, we invite you to join us for the Mehfil-e-Nikah and Dawat-e-Valima.",
+      "With the blessings of Allah and our families, we invite you to join us for the Dawat-e-Walima.",
   },
 
   events: [
     {
-      id: "nikah",
-      name: "Mehfil-e-Nikah",
-      subTitle: "The Sacred Marriage Ceremony",
-      date: "Saturday, 30 January 2027",
-      dateISO: "2027-01-30",
-      islamicDate: "22nd Sha'ban 1448 Hijri (Inshallah  )",
-      time: "7:00 PM",
-      venue: "THE GOLDEN MARRIAGE GROUND",
-      address:
-        "behind Buddha Statue, opp. Shiv Temple, Nala Sopara, Samel Pada, Nalasopara West, Vasai-Virar, Mumbai, Maharashtra 401203",
-      city: "",
-      state: "",
-      country: "India",
-      mapsSearchUrl:
-        "https://www.google.com/maps/place/THE+GOLDEN+MARRIAGE+GROUND/@19.41917,72.8013881,17z/data=!3m1!4b1!4m12!1m5!3m4!2zMTnCsDI2JzI2LjUiTiA3MsKwNDgnNTUuOSJF!8m2!3d19.4406944!4d72.8155278!3m5!1s0x3be7ab5478a02df3:0xdbf1b6f058d3a44c!8m2!3d19.41917!4d72.803963!16s%2Fg%2F11p211cx5c?entry=ttu&g_ep=EgoyMDI2MTEyMi4wIKXMDSoASAFQAw%3D%3D",
-      badge: "Nikah Ceremony",
-    },
-    {
-      id: "valima",
-      name: "Dawat-e-walima",
+      id: "walima",
+      name: "Dawat-e-Walima",
       subTitle: "The Joyful Reception",
       date: "Sunday, 31 January 2027",
       dateISO: "2027-01-31",
-      islamicDate: "23rd Sha'ban 1448 Hijri",
-      time: "7:00 PM",
+      islamicDate: "23rd Sha'ban 1448 Hijri (Inshallah)",
+      time: "7:00 PM - 11:00 PM",
       venue: "Jivdani Shaadi Ground",
       address: "D-Mart, opposite SBS Global School, Ekvira Darshan, Virar East",
       city: "Vasai-Virar",
@@ -153,7 +135,7 @@ export const weddingData: WeddingData = {
     bride: {
       side: "bride",
       title: "Bride's Family",
-      candidateName: "Ayesha Siddiqua",
+      candidateName: "Aiyesha Siddiqua",
       qualifications: "",
       relationshipTitle: "",
       fatherInfo: "Haji Shamsul haque Choudhary",
@@ -162,11 +144,11 @@ export const weddingData: WeddingData = {
     groom: {
       side: "groom",
       title: "Groom's Family",
-      candidateName: "Shoeb",
+      candidateName: "Shoeb Khan",
       qualifications: "",
       relationshipTitle: "Son of Shamsheer Khan",
-      fatherInfo: ["Khurshid Qasmi", "Tauheed Khan", "Tabraiz Khan"],
-      brothers: ["Wasim Khan", "Imran Khan", "Asif Khan"],
+      fatherInfo: ["Khurshid Qasmi", "Tabraiz Khan", "Tauheed Khan"],
+      brothers: ["Wasim Khan", "Imran Khan", "Aamir Khan", "Asif Khan"],
       additionalInfo: "",
       issuedBy: "Cordially Invited by Shamsheer Khan & Family",
     },
@@ -183,9 +165,9 @@ export const weddingData: WeddingData = {
     sbtFamilyCompliments: "With Best Compliments: Khan Family",
   },
   shareDetails: {
-    title: "Wedding Invitation — Shoeb & Ayesha Siddiqua",
+    title: "Walima Invitation — Shoeb Khan & Aiyesha Siddiqua",
     messageText:
-      "Wedding Invitation — Shoeb  & Ayesha Siddiqua\n\nMehfil-e-Nikah: 30 January 2027 (22nd Sha'ban 1448 Hijri) at 7:00 PM, THE GOLDEN MARRIAGE GROUND.\n\nDawat-e-Valima: 31 January 2027 (23rd Sha'ban 1448 Hijri), Jivdani Shaadi Ground.\n\nWe warmly invite you to join us and bless the couple.",
+      "Walima Invitation — Shoeb Khan & Aiyesha Siddiqua\n\nDawat-e-Walima: Sunday, 31 January 2027 (23rd Sha'ban 1448 Hijri) from 7:00 PM to 11:00 PM, Jivdani Shaadi Ground, Virar East.\n\nWe warmly invite you to join us and bless the couple.",
   },
   qrCode: {
     imageSrc: "/images/wedding-qr.png",
@@ -200,9 +182,9 @@ export const galleryItems: GalleryItem[] = [
     id: "wedding-artwork",
     title: "Wedding Floral Artwork",
     caption:
-      "Commemorative illustrated wedding artwork of Shoeb  & Ayesha Siddiqua with pink floral wreath and royal crest.",
+      "Commemorative illustrated wedding artwork of Shoeb Khan  & Aiyesha Siddiqua with pink floral wreath and royal crest.",
     src: "/images/wedding-qr.png",
-    alt: "Shoeb weds Ayesha Siddiqua illustrated wedding artwork",
+    alt: "Shoeb Khan weds Aiyesha Siddiqua illustrated wedding artwork",
     tag: "Artwork",
   },
   {

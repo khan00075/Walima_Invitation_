@@ -28,13 +28,19 @@ export function VenueSection() {
             Venues &amp; Directions
           </h2>
           <p className="font-serif italic text-sm sm:text-base text-[#5E5A4F]">
-            Easily locate both ceremonial venues. Click below to open directions in Google Maps.
+            Easily locate the Walima venue. Click below to open directions in Google Maps.
           </p>
           <OrnamentalDivider variant="gold" symbol="floral" className="mt-4" />
         </div>
 
-        {/* Venues Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+        {/* Venues Grid (centered when single venue) */}
+        <div
+          className={
+            weddingData.events.length === 1
+              ? "max-w-xl mx-auto"
+              : "grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10"
+          }
+        >
           {weddingData.events.map((event) => {
             const locationParts = [event.city, event.state, event.country]
               .filter(Boolean)
@@ -45,7 +51,6 @@ export function VenueSection() {
             const fullAddress = addressParts
               ? `${event.venue}, ${addressParts}`
               : event.venue;
-            const isNikah = event.id === "nikah";
 
             return (
               <div
@@ -55,7 +60,7 @@ export function VenueSection() {
                 {/* Header Banner */}
                 <div className="bg-[#243A2D] text-white p-6 sm:p-7 relative">
                   <div className="inline-block px-3 py-1 rounded-full bg-[#B58B35]/25 border border-[#E5C365]/30 text-[#E5C365] text-xs font-serif uppercase tracking-widest font-semibold mb-2">
-                    {isNikah ? "Nikah Venue" : "Valima Venue"}
+                    Walima Venue
                   </div>
                   <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#F8F3E8]">
                     {event.venue}

@@ -230,7 +230,7 @@ export function ScratchToReveal() {
       {/* Soft atmospheric center highlight */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[520px] h-[520px] bg-white/20 rounded-full blur-3xl pointer-events-none" />
 
-      <div className="max-w-xl mx-auto relative z-10 flex flex-col items-center">
+      <div className="w-full max-w-xl mx-auto relative z-10 flex flex-col items-center">
         {/* Title: 'Scratch to Reveal' in flowing calligraphy script matching user reference */}
         <h2 className="font-script text-5xl sm:text-7xl text-[#445848] tracking-wide mb-1 select-none drop-shadow-xs">
           Scratch to Reveal
@@ -254,7 +254,7 @@ export function ScratchToReveal() {
         </p>
 
         {/* Scratch Card Heart Wrapper with SVG outline and drop shadow */}
-        <div className="relative w-[340px] sm:w-[360px] h-[300px] sm:h-[320px] mx-auto select-none">
+        <div className="relative w-full max-w-[340px] sm:max-w-[360px] aspect-[9/8] mx-auto select-none">
           {/* SVG Heart Border & Shadow Frame */}
           <svg
             className="absolute inset-0 w-full h-full pointer-events-none z-20 drop-shadow-lg"
@@ -278,37 +278,37 @@ export function ScratchToReveal() {
             }}
           >
             {/* UNDERNEATH LAYER: The Revealed Couple's Names */}
-            <div className="absolute inset-0 bg-[#FDFBF7] flex flex-col items-center justify-center px-4 pt-8 pb-6 text-center">
-              <div className="flex flex-col items-center justify-center max-w-[260px]">
+            <div className="absolute inset-0 bg-[#FDFBF7] flex flex-col items-center justify-center px-6 pt-6 pb-8 text-center">
+              <div className="flex flex-col items-center justify-center w-full max-w-[230px] sm:max-w-[260px]">
                 {/* Decorative crown / sparkle */}
                 <div className="inline-flex items-center justify-center text-[#B58B35] mb-1">
                   <Sparkles className="w-4 h-4 text-[#B58B35] animate-pulse" />
                 </div>
 
-                <span className="font-serif text-[10px] sm:text-[11px] tracking-[0.25em] text-[#8C7031] uppercase font-bold mb-1">
+                <span className="font-serif text-[9px] sm:text-[11px] tracking-[0.2em] sm:tracking-[0.25em] text-[#8C7031] uppercase font-bold mb-1">
                   The Blessed Couple
                 </span>
 
                 {/* Groom's Name */}
-                <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#1E3025] tracking-tight leading-none">
+                <h3 className="font-display text-xl sm:text-3xl font-bold text-[#1E3025] tracking-tight leading-none">
                   {weddingData.groom.shortName}
                 </h3>
 
                 {/* Elegant Ampersand Divider */}
                 <div className="flex items-center justify-center gap-2 my-1 text-[#B58B35]">
-                  <span className="h-[1px] w-8 bg-[#B58B35]/50" />
-                  <span className="font-script text-3xl text-[#8C7031] leading-none">&amp;</span>
-                  <span className="h-[1px] w-8 bg-[#B58B35]/50" />
+                  <span className="h-[1px] w-7 sm:w-8 bg-[#B58B35]/50" />
+                  <span className="font-script text-2xl sm:text-3xl text-[#8C7031] leading-none">&amp;</span>
+                  <span className="h-[1px] w-7 sm:w-8 bg-[#B58B35]/50" />
                 </div>
 
                 {/* Bride's Name */}
-                <h4 className="font-display text-2xl sm:text-3xl font-bold text-[#1E3025] tracking-tight leading-none">
+                <h4 className="font-display text-xl sm:text-3xl font-bold text-[#1E3025] tracking-tight leading-tight">
                   {weddingData.bride.shortName}
                 </h4>
 
                 {/* Dates */}
-                <p className="font-serif text-[11px] sm:text-xs text-[#554C3E] mt-3 font-medium tracking-wide">
-                  30 &amp; 31 January 2027
+                <p className="font-serif text-[10px] sm:text-xs text-[#554C3E] mt-2 sm:mt-3 font-medium tracking-wide">
+                  31 January 2027
                 </p>
               </div>
             </div>
