@@ -22,7 +22,8 @@ export interface FamilySide {
   candidateName: string;
   qualifications: string;
   relationshipTitle: string;
-  fatherInfo: string;
+  fatherInfo: string | string[];
+  brothers?: string[];
   additionalInfo: string;
   issuedBy?: string;
 }

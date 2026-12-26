@@ -84,22 +84,23 @@ export function FamilySection() {
                 )} */}
 
                 {/* Father's Brothers */}
-                {groom.fatherInfo?.length > 0 && (
-                  <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20">
-                    <span className="text-xs uppercase tracking-wider text-[#9DA78B] block font-semibold">
-                      Respected Chacha & Taya Jan
-                    </span>
+                {Array.isArray(groom.fatherInfo) &&
+                  groom.fatherInfo.length > 0 && (
+                    <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20">
+                      <span className="text-xs uppercase tracking-wider text-[#9DA78B] block font-semibold">
+                        Respected Chacha & Taya Jan
+                      </span>
 
-                    <div className="font-display text-base font-semibold text-[#243A2D] mt-1">
-                      {groom.fatherInfo.map((name, index) => (
-                        <p key={index}>{name}</p>
-                      ))}
+                      <div className="font-display text-base font-semibold text-[#243A2D] mt-1">
+                        {groom.fatherInfo.map((name, index) => (
+                          <p key={index}>{name}</p>
+                        ))}
+                      </div>
                     </div>
-                  </div>
-                )}
+                  )}
 
                 {/* Groom's Brothers */}
-                {groom.brothers?.length > 0 && (
+                {groom.brothers && groom.brothers.length > 0 && (
                   <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20">
                     <span className="text-xs uppercase tracking-wider text-[#9DA78B] block font-semibold">
                       Brothers of the Groom
@@ -164,7 +165,7 @@ export function FamilySection() {
                   </div>
                 )}
 
-                {bride.fatherInfo && (
+                {bride.fatherInfo && typeof bride.fatherInfo === "string" && (
                   <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20">
                     <span className="text-xs uppercase tracking-wider text-[#9DA78B] block font-semibold">
                       Daughter of

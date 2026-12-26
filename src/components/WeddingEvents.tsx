@@ -26,7 +26,9 @@ export function WeddingEvents() {
   };
 
   const formatAddressParts = (event: (typeof weddingData.events)[0]) =>
-    [event.address, event.city, event.state, event.country].filter(Boolean).join(", ");
+    [event.address, event.city, event.state, event.country]
+      .filter(Boolean)
+      .join(", ");
 
   const createGoogleCalendarLink = (event: (typeof weddingData.events)[0]) => {
     // Walima: 2027-01-31T19:00:00+05:30 -> UTC: 20270131T133000Z
@@ -34,22 +36,25 @@ export function WeddingEvents() {
 
     const addressLine = formatAddressParts(event);
     const title = encodeURIComponent(
-      `${event.name} — ${weddingData.groom.fullName} & ${weddingData.bride.fullName}`
+      `${event.name} — ${weddingData.groom.fullName} & ${weddingData.bride.fullName}`,
     );
     const details = encodeURIComponent(
       `${event.name}\nDate: ${event.date}\nTime: ${event.time}\n${
         event.lunchDetail ? event.lunchDetail + "\n" : ""
-      }Venue: ${event.venue}${addressLine ? `, ${addressLine}` : ""}`
+      }Venue: ${event.venue}${addressLine ? `, ${addressLine}` : ""}`,
     );
     const location = encodeURIComponent(
-      `${event.venue}${addressLine ? `, ${addressLine}` : ""}`
+      `${event.venue}${addressLine ? `, ${addressLine}` : ""}`,
     );
 
     return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${dates}&details=${details}&location=${location}`;
   };
 
   return (
-    <section id="celebrations" className="py-20 sm:py-28 px-4 sm:px-6 bg-[#F8F3E8] relative">
+    <section
+      id="celebrations"
+      className="py-20 sm:py-28 px-4 sm:px-6 bg-[#F8F3E8] relative"
+    >
       <div className="max-w-5xl mx-auto">
         {/* Section Heading */}
         <div className="text-center max-w-2xl mx-auto mb-14">
@@ -60,7 +65,8 @@ export function WeddingEvents() {
             Auspicious Celebrations
           </h2>
           <p className="font-serif italic text-sm sm:text-base text-[#5E5A4F]">
-            We cordially invite you and your family to grace this auspicious occasion with your esteemed presence and heartfelt prayers.
+            We cordially invite you and your family to grace this auspicious
+            occasion with your esteemed presence and heartfelt prayers.
           </p>
           <OrnamentalDivider variant="gold" symbol="floral" className="mt-4" />
         </div>
@@ -75,7 +81,9 @@ export function WeddingEvents() {
         >
           {weddingData.events.map((event, index) => {
             const addressParts = formatAddressParts(event);
-            const fullAddress = addressParts ? `${event.venue}, ${addressParts}` : event.venue;
+            const fullAddress = addressParts
+              ? `${event.venue}, ${addressParts}`
+              : event.venue;
 
             return (
               <div
@@ -90,7 +98,7 @@ export function WeddingEvents() {
 
                   {/* Badge */}
                   <div className="inline-block px-4 py-1 rounded-full bg-[#B58B35]/30 border border-[#E5C365]/40 text-[#E5C365] text-xs font-serif uppercase tracking-widest font-semibold mb-3">
-                    Event {index + 1} · {event.badge}
+                    {event.badge}
                   </div>
 
                   <h3 className="font-display text-2xl sm:text-3xl text-[#F8F3E8] font-bold tracking-tight">
