@@ -64,10 +64,10 @@ export const metadata: Metadata = {
       "A wedding invitation for the Dawat-e-Walima on 31 January 2027.",
     images: [
       {
-        url: "/images/wedding-artwork.png",
-        width: 1248,
-        height: 832,
-        type: "image/png",
+        url: "/images/og-preview.jpg",
+        width: 1200,
+        height: 800,
+        type: "image/jpeg",
         alt: "Walima Invitation - Shoeb Khan & Aiyesha",
       },
     ],
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     title: "Shoeb Khan & Aiyesha — Walima Invitation",
     description:
       "Dawat-e-Walima: Sunday, 31 January 2027 at 7:00 PM",
-    images: ["/images/wedding-artwork.png"],
+    images: ["/images/og-preview.jpg"],
   },
   icons: {
     icon: "/favicon.ico",
