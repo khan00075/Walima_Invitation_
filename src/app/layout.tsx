@@ -43,30 +43,39 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : "http://localhost:3000");
+
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://shoeb-weds-ayesha.wedding"
-  ),
-  title: "Shoeb Khan & Ayesha — Wedding Invitation",
+  metadataBase: new URL(siteUrl),
+  title: "Shoeb Khan & Aiyesha — Walima Invitation",
   description:
     "A wedding invitation for the Dawat-e-Walima on 31 January 2027.",
   openGraph: {
+    url: "/",
+    siteName: "Shoeb Khan & Aiyesha — Walima Invitation",
     title: "Shoeb Khan & Aiyesha — Walima Invitation",
     description:
       "A wedding invitation for the Dawat-e-Walima on 31 January 2027.",
     images: [
       {
         url: "/images/wedding-artwork.png",
-        width: 1200,
-        height: 800,
-        alt: "Wedding Invitation - Shoeb Khan & Ayesha",
+        width: 1248,
+        height: 832,
+        type: "image/png",
+        alt: "Walima Invitation - Shoeb Khan & Aiyesha",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shoeb Khan & Ayesha — Wedding Invitation",
+    title: "Shoeb Khan & Aiyesha — Walima Invitation",
     description:
       "Dawat-e-Walima: Sunday, 31 January 2027 at 7:00 PM",
     images: ["/images/wedding-artwork.png"],
