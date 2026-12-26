@@ -43,42 +43,40 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : process.env.VERCEL_URL
-      ? `https://${process.env.VERCEL_URL}`
-      : "http://localhost:3000");
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://shoebwalimainvitation.vercel.app";
+const OG_IMAGE_URL = `${SITE_URL}/images/og-preview.jpg`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(SITE_URL),
   title: "Shoeb Khan & Aiyesha — Walima Invitation",
   description:
     "A wedding invitation for the Dawat-e-Walima on 31 January 2027.",
   openGraph: {
-    url: "/",
+    url: SITE_URL,
     siteName: "Shoeb Khan & Aiyesha — Walima Invitation",
     title: "Shoeb Khan & Aiyesha — Walima Invitation",
     description:
       "A wedding invitation for the Dawat-e-Walima on 31 January 2027.",
+    locale: "en_US",
+    type: "website",
     images: [
       {
-        url: "/images/og-preview.jpg",
+        url: OG_IMAGE_URL,
+        secureUrl: OG_IMAGE_URL,
         width: 1200,
         height: 800,
         type: "image/jpeg",
         alt: "Walima Invitation - Shoeb Khan & Aiyesha",
       },
     ],
-    type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Shoeb Khan & Aiyesha — Walima Invitation",
     description:
       "Dawat-e-Walima: Sunday, 31 January 2027 at 7:00 PM",
-    images: ["/images/og-preview.jpg"],
+    images: [OG_IMAGE_URL],
   },
   icons: {
     icon: "/favicon.ico",
